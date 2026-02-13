@@ -1,0 +1,20 @@
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\Selenium Practice.exe
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\Selenium Practice.deps.json
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\Selenium Practice.runtimeconfig.json
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\Selenium Practice.dll
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\Selenium Practice.pdb
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\WebDriver.dll
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\runtimes\linux\native\selenium-manager
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\runtimes\osx\native\selenium-manager
+C:\Users\aryag\Desktop\Selenium Practice\bin\Debug\net8.0\runtimes\win\native\selenium-manager.exe
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.csproj.AssemblyReference.cache
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.AssemblyInfoInputs.cache
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.AssemblyInfo.cs
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.csproj.CoreCompileInputs.cache
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium.A9CB8BA5.Up2Date
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.dll
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\refint\Selenium Practice.dll
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.pdb
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\Selenium Practice.genruntimeconfig.cache
+C:\Users\aryag\Desktop\Selenium Practice\obj\Debug\net8.0\ref\Selenium Practice.dll

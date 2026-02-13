@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7VLxMXeTbI8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aryag\\Desktop\\Selenium Practice\\search\\search.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aryag\\.nuget\\packages\\selenium.webdriver\\4.40.0\\selenium.webdriver.4.40.0.nupkg.sha512",
+    "C:\\Users\\aryag\\.nuget\\packages\\selenium.webdriver.chromedriver\\145.0.7632.6700\\selenium.webdriver.chromedriver.145.0.7632.6700.nupkg.sha512"
+  ],
+  "logs": []
+}
